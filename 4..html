@@ -1,0 +1,29 @@
+# Fungsi untuk menjumlahkan dua bilangan
+def hitung_jumlah(bilangan1, bilangan2):
+    """Menghitung jumlah dari dua bilangan."""
+    jumlah = bilangan1 + bilangan2
+    return jumlah
+
+# Bagian utama program
+if __name__ == "__main__":
+    print("Program Penjumlah Dua Bilangan")
+
+    try:
+        # Meminta input dari pengguna
+        input_bil1 = input("Masukkan bilangan pertama: ")
+        input_bil2 = input("Masukkan bilangan kedua: ")
+
+        # Mengubah input (string) menjadi bilangan (float)
+        # Menggunakan float agar bisa menerima bilangan desimal
+        bilangan_a = float(input_bil1)
+        bilangan_b = float(input_bil2)
+
+        # Memanggil fungsi untuk mendapatkan hasil
+        hasil = hitung_jumlah(bilangan_a, bilangan_b)
+
+        # Menampilkan hasil
+        print(f"\nHasil penjumlahan dari {bilangan_a} dan {bilangan_b} adalah: {hasil}")
+
+    except ValueError:
+        # Menangani kesalahan jika input bukan bilangan
+        print("\nKesalahan: Input yang Anda masukkan tidak valid. Harap masukkan hanya bilangan.")
